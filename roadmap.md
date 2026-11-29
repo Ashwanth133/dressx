@@ -4,4 +4,4 @@
 - [x] Clean desktop/mobile navigation and footer links
 - [x] Remove fake policy content from product pages
 - [x] Verify remaining storefront routes and responsive navigation
-- [ ] Remove Shopify integrations and rename the app to DREESX as requested; first confirm the existing storefront can support the requested Login, Create Account, Shop, Cart, Checkout, and Order Success flow without a rebuild.
+- [ ] Convert the confirmed storefront to DREESX without changing its visual style: remove Shopify, add Login, Create Account, Shop, Cart, Checkout, and Order Success. Checkout is demo-only, and accounts use email/password without profile records.
